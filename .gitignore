@@ -1,0 +1,15 @@
+# Compiled output files
+*.vcd
+*.out
+*_tb
+*_tb.exe
+
+# Backup files
+*.bak
+*~
+
+# Editor files
+*.swp
+*.swo
+.DS_Store
+
